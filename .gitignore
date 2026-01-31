@@ -1,0 +1,15 @@
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs & output
+app_log/
+output/
+
+# OS
+.DS_Store
+Thumbs.db
